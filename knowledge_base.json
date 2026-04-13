@@ -1,0 +1,46 @@
+{
+  "diseases": [
+    {
+      "name": "Malaria",
+      "keywords": ["malaria", "mosquito", "plasmodium"],
+      "information": "Malaria is a disease caused by a parasite, transmitted by the bite of infected mosquitoes.",
+      "symptoms": ["Fever", "Chills", "Headache", "Nausea", "Vomiting", "Muscle pain"],
+      "prevention": ["Use mosquito nets", "Use insect repellent", "Wear long-sleeved clothing", "Eliminate standing water"]
+    },
+    {
+      "name": "COVID-19",
+      "keywords": ["covid", "corona", "coronavirus", "sars-cov-2"],
+      "information": "COVID-19 is an infectious disease caused by the SARS-CoV-2 virus.",
+      "symptoms": ["Fever", "Cough", "Loss of taste or smell", "Difficulty breathing", "Fatigue"],
+      "prevention": ["Wear a mask in crowded spaces", "Wash hands frequently", "Maintain social distancing", "Get vaccinated"]
+    },
+    {
+      "name": "Dengue",
+      "keywords": ["dengue", "breakbone fever"],
+      "information": "Dengue is a viral infection transmitted to humans through the bite of infected mosquitoes.",
+      "symptoms": ["High fever", "Severe headache", "Pain behind the eyes", "Joint and muscle pain", "Rash"],
+      "prevention": ["Use mosquito repellent", "Wear protective clothing", "Avoid mosquito breeding by covering water containers"]
+    },
+    {
+      "name": "Diabetes",
+      "keywords": ["diabetes", "sugar", "blood sugar", "diabetic"],
+      "information": "Diabetes is a chronic, metabolic disease characterized by elevated levels of blood glucose (or blood sugar).",
+      "symptoms": ["Increased thirst", "Frequent urination", "Extreme hunger", "Unexplained weight loss", "Fatigue", "Blurred vision"],
+      "prevention": ["Eat a healthy diet", "Maintain a healthy weight", "Engage in regular physical activity", "Avoid tobacco use"]
+    },
+    {
+      "name": "Hypertension",
+      "keywords": ["hypertension", "blood pressure", "high bp"],
+      "information": "Hypertension (high blood pressure) is when the pressure in your blood vessels is too high (140/90 mmHg or higher). It is common but can be serious if not treated.",
+      "symptoms": ["Often has no symptoms (silent killer)", "Morning headaches", "Nosebleeds", "Irregular heart rhythms"],
+      "prevention": ["Reduce salt intake", "Eat more fruit and vegetables", "Be physically active on a regular basis", "Avoid use of tobacco"]
+    },
+    {
+       "name": "Heart Attack",
+       "keywords": ["heart attack", "myocardial infarction", "chest pain", "heart disease"],
+       "information": "A heart attack occurs when the flow of blood to the heart is severely reduced or blocked.",
+       "symptoms": ["Chest pain or discomfort", "Feeling weak, light-headed, or faint", "Pain in the jaw, neck, or back", "Pain or discomfort in one or both arms or shoulders", "Shortness of breath"],
+       "prevention": ["Maintain healthy blood pressure and cholesterol levels", "Eat a heart-healthy diet", "Exercise regularly", "Do not smoke"]
+    }
+  ]
+}

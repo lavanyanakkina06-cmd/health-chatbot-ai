@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Public Health Assistant</title>
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-avatar">
+                <img src="{{ url_for('static', filename='images/robot.png') }}" alt="AI Robot Mascot">
+            </div>
+            <div class="header-info">
+                <h1>HealthBot</h1>
+                <p>Your AI Public Health Assistant</p>
+            </div>
+            <div class="status-indicator"></div>
+        </header>
+
+        <!-- Chat Area -->
+        <div class="chat-box" id="chat-box">
+            <!-- Initial Greeting -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hello! I am your HealthBot. I provide awareness and preventive tips for diseases like Malaria, COVID-19, Dengue, and more. How can I help you today?
+                </div>
+            </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typing-indicator" style="display: none;">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- Input Area -->
+        <footer class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type your health query..." autocomplete="off">
+            <button id="send-btn" aria-label="Send Message">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </footer>
+    </div>
+
+    <!-- JavaScript logic -->
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
